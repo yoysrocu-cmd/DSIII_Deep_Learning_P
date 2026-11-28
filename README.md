@@ -1,5 +1,14 @@
 # Pre-entrega 1: Pipeline de entrenamiento, validación y clasificador base
 
+# Arbol de estructura 
+DSIII_Deep_Learning_P/
+├── data/
+├── notebook/
+├── src/
+├── .gitignore
+├── README.md
+└── requirements.txt
+
 ## ⚙️ Configuración del Experimento
 - **Versión de PyTorch:** `2.11.0+cpu`
 - **Dispositivo utilizado:** `cpu`
