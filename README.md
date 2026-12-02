@@ -1,4 +1,3 @@
-cat > README.md << 'MDEOF'
 # Pre-entrega 1: Pipeline de entrenamiento, validación y clasificador base
 
 # Arbol de estructura 
